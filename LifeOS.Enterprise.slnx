@@ -1,0 +1,47 @@
+<Solution>
+  <Folder Name="/modules/" />
+  <Folder Name="/modules/Analytics/">
+    <Project Path="modules/Analytics/Analytics.Application/Analytics.Application.csproj" />
+    <Project Path="modules/Analytics/Analytics.Domain/Analytics.Domain.csproj" />
+    <Project Path="modules/Analytics/Analytics.Infrastructure/Analytics.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/modules/Expenses/">
+    <Project Path="modules/Expenses/Expenses.Application/Expenses.Application.csproj" />
+    <Project Path="modules/Expenses/Expenses.Domain/Expenses.Domain.csproj" />
+    <Project Path="modules/Expenses/Expenses.Infrastructure/Expenses.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/modules/Habits/">
+    <Project Path="modules/Habits/Habits.Application/Habits.Application.csproj" />
+    <Project Path="modules/Habits/Habits.Domain/Habits.Domain.csproj" />
+    <Project Path="modules/Habits/Habits.Infrastructure/Habits.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/modules/Identity/">
+    <Project Path="modules/Identity/Identity.Application/Identity.Application.csproj" />
+    <Project Path="modules/Identity/Identity.Domain/Identity.Domain.csproj" />
+    <Project Path="modules/Identity/Identity.Infrastructure/Identity.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/modules/Learning/">
+    <Project Path="modules/Learning/Learning.Application/Learning.Application.csproj" />
+    <Project Path="modules/Learning/Learning.Domain/Learning.Domain.csproj" />
+    <Project Path="modules/Learning/Learning.Infrastructure/Learning.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/modules/YouTube/">
+    <Project Path="modules/YouTube/YouTube.Application/YouTube.Application.csproj" />
+    <Project Path="modules/YouTube/YouTube.Domain/YouTube.Domain.csproj" />
+    <Project Path="modules/YouTube/YouTube.Infrastructure/YouTube.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/shared/" />
+  <Folder Name="/shared/BuildingBlocks/">
+    <Project Path="shared/BuildingBlocks/BuildingBlocks.Application/BuildingBlocks.Application.csproj" />
+    <Project Path="shared/BuildingBlocks/BuildingBlocks.Domain/BuildingBlocks.Domain.csproj" />
+    <Project Path="shared/BuildingBlocks/BuildingBlocks.Infrastructure/BuildingBlocks.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/src/">
+    <Project Path="src/LifeOS.API/LifeOS.API.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/LifeOS.ArchitectureTests/LifeOS.ArchitectureTests.csproj" />
+    <Project Path="tests/LifeOS.IntegrationTests/LifeOS.IntegrationTests.csproj" />
+    <Project Path="tests/LifeOS.UnitTests/LifeOS.UnitTests.csproj" />
+  </Folder>
+</Solution>

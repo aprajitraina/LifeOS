@@ -1,0 +1,47 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <IsPackable>false</IsPackable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="coverlet.collector" Version="6.0.4" />
+    <PackageReference Include="Microsoft.NET.Test.Sdk" Version="17.14.1" />
+    <PackageReference Include="NetArchTest.Rules" Version="1.3.2" />
+    <PackageReference Include="xunit" Version="2.9.3" />
+    <PackageReference Include="xunit.runner.visualstudio" Version="3.1.4" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Using Include="Xunit" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\src\LifeOS.API\LifeOS.API.csproj" />
+    <ProjectReference Include="..\..\shared\BuildingBlocks\BuildingBlocks.Domain\BuildingBlocks.Domain.csproj" />
+    <ProjectReference Include="..\..\shared\BuildingBlocks\BuildingBlocks.Application\BuildingBlocks.Application.csproj" />
+    <ProjectReference Include="..\..\shared\BuildingBlocks\BuildingBlocks.Infrastructure\BuildingBlocks.Infrastructure.csproj" />
+    <ProjectReference Include="..\..\modules\Identity\Identity.Domain\Identity.Domain.csproj" />
+    <ProjectReference Include="..\..\modules\Identity\Identity.Application\Identity.Application.csproj" />
+    <ProjectReference Include="..\..\modules\Identity\Identity.Infrastructure\Identity.Infrastructure.csproj" />
+    <ProjectReference Include="..\..\modules\Habits\Habits.Domain\Habits.Domain.csproj" />
+    <ProjectReference Include="..\..\modules\Habits\Habits.Application\Habits.Application.csproj" />
+    <ProjectReference Include="..\..\modules\Habits\Habits.Infrastructure\Habits.Infrastructure.csproj" />
+    <ProjectReference Include="..\..\modules\Learning\Learning.Domain\Learning.Domain.csproj" />
+    <ProjectReference Include="..\..\modules\Learning\Learning.Application\Learning.Application.csproj" />
+    <ProjectReference Include="..\..\modules\Learning\Learning.Infrastructure\Learning.Infrastructure.csproj" />
+    <ProjectReference Include="..\..\modules\Expenses\Expenses.Domain\Expenses.Domain.csproj" />
+    <ProjectReference Include="..\..\modules\Expenses\Expenses.Application\Expenses.Application.csproj" />
+    <ProjectReference Include="..\..\modules\Expenses\Expenses.Infrastructure\Expenses.Infrastructure.csproj" />
+    <ProjectReference Include="..\..\modules\YouTube\YouTube.Domain\YouTube.Domain.csproj" />
+    <ProjectReference Include="..\..\modules\YouTube\YouTube.Application\YouTube.Application.csproj" />
+    <ProjectReference Include="..\..\modules\YouTube\YouTube.Infrastructure\YouTube.Infrastructure.csproj" />
+    <ProjectReference Include="..\..\modules\Analytics\Analytics.Domain\Analytics.Domain.csproj" />
+    <ProjectReference Include="..\..\modules\Analytics\Analytics.Application\Analytics.Application.csproj" />
+    <ProjectReference Include="..\..\modules\Analytics\Analytics.Infrastructure\Analytics.Infrastructure.csproj" />
+  </ItemGroup>
+
+</Project>

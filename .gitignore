@@ -1,0 +1,21 @@
+## .NET / Visual Studio
+bin/
+obj/
+*.user
+*.suo
+.vs/
+.idea/
+*.DotSettings.user
+
+## Build results
+[Dd]ebug/
+[Rr]elease/
+artifacts/
+
+## NuGet
+*.nupkg
+**/packages/
+
+## OS
+.DS_Store
+Thumbs.db
